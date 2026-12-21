@@ -1,9 +1,9 @@
 cask "bilimusic" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.4"
-  sha256 arm:   "865bb21cee9e91d09a5dd6c67a24d61aa3378ac35183c8705fbb77e917198741",
-         intel: "2ee025a76702d4712cbe8bd64e96ea11a9216728c8594a2fea5b93a709b85e4f"
+  version "0.1.6"
+  sha256 arm:   "7739dd94b1dd4d50c3ac67b90a678079476978f6c7113dffb3906aaaf7efc6db",
+         intel: "18482c9e7dbbede6fc2a4ae4888ef9d6c78d6d5a755f9d030bfe5131c08f8d02"
 
   url "https://github.com/6iKUN6/biliMusic/releases/download/v#{version}/BiliMusic_#{version}_#{arch}.dmg"
   name "BiliMusic"
