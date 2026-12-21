@@ -17,12 +17,6 @@ cask "bilimusic" do
 
   app "BiliMusic.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/BiliMusic.app"],
-                   sudo: false
-  end
-
   zap trash: [
     "~/Library/Application Support/com.bilimusic.desktop",
     "~/Library/Caches/com.bilimusic.desktop",
